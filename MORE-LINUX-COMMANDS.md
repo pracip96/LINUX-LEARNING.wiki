@@ -1,0 +1,1 @@
+whatis <cmd> : Provides details of what a command does
