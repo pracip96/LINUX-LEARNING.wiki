@@ -55,3 +55,6 @@ To add an alias, like ll for ls -l, use:
 
 **echo 'alias ll="ls -l"' >> ~/.profile**
 
+**alias up=uptime**
+
+**echo 'alias up=uptime' >> ~bob/.profile**
