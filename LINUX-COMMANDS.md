@@ -1,17 +1,29 @@
 Welcome to the LINUX-LEARNING wiki!
 **Commands on LINUX**
 **pwd** : prints present work directory
+
 ****ls****: list contents in directory
+
 ls -l ( LONG LIST, PROVIDE MORE DETAILS files/access/ownsership)
+
 ls -a (TO view hidden files): We notice two files represent . and .. (. refers CWD and .. refers WD above he CWD)
+
 ls -lt
+
 ls -ltr
+
 ******mkdir******: make directory
+
 _Example_: mkdir Asia ( Creates one folder)
+
 _Example_: mkdir A B C (Creates three folders)
+
 _Example_: mkdir India/Mumbai (Creates Mumbai under already created India directory)
+
 **Example**: mkdir -p India/Mumbai (Creates Mumbai under India directory)
+
 **cd**: Change Directory
+
 <img width="617" alt="image" src="https://github.com/user-attachments/assets/f57ff5c4-2681-4a8f-9381-03757b1f0cd6">
 
 **ABSOLUTE & RELATIVE PATH**
