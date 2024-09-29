@@ -42,3 +42,6 @@ cp asia/india/mumbai/city.txt africa/egypt/cairo
 **REMOVE A FILE FROM DIRECTORY**
 
 rm e/uk/lon/ton.txt
+
+CAT CMD
+cat /asia/india/mumbai/city.txt
