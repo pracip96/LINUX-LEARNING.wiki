@@ -1,0 +1,11 @@
+**LINUX KERNALS**
+* MEMORY MANAGEMENT
+* PROCESS MANAGEMENT
+* DEVICE DRIVERS
+* SYSTEM CALLS & SECURITY
+* MONOLITHIC
+* MODULAR
+
+**KERNAL VERSIONS**
+* uname: display ino about kernal
+* uname -r: display kernal version
