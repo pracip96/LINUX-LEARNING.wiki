@@ -2,6 +2,10 @@ Welcome to the LINUX-LEARNING wiki!
 **Commands on LINUX**
 **pwd** : prints present work directory
 ****ls****: list contents in directory
+ls -l ( LONG LIST, PROVIDE MORE DETAILS files/access/ownsership)
+ls -a (TO view hidden files): We notice two files represent . and .. (. refers CWD and .. refers WD above he CWD)
+ls -lt
+ls -ltr
 ******mkdir******: make directory
 _Example_: mkdir Asia ( Creates one folder)
 _Example_: mkdir A B C (Creates three folders)
@@ -43,5 +47,18 @@ cp asia/india/mumbai/city.txt africa/egypt/cairo
 
 rm e/uk/lon/ton.txt
 
-CAT CMD
+**CAT CMD**
+
 cat /asia/india/mumbai/city.txt
+
+**TOUCH CMD**
+
+touch /home/mi/asia/china/country.txt (CREATES EMPTY FILE)
+
+**PAGERS**
+
+more newfile.txt (View contents in a scrollable manner)  and less commands
+
+<img width="418" alt="image" src="https://github.com/user-attachments/assets/5584ef63-1389-42e8-ab13-ed700e9f0bdf">
+
+ 
