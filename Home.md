@@ -16,6 +16,8 @@ Absolute Path: Location of Path from the ROOT Directory(ROOT Directory denoted b
 <img width="569" alt="image" src="https://github.com/user-attachments/assets/9379f79d-735d-454f-9f73-5c1c535458cc">
 
 pwd: /home/michael
-ABSOLUTE PATH: /home/michael
+
+ABSOLUTE PATH: /home/michael/Asia
+
 RELATIVE PATH: Path in relation to present working directory (cd Asia)
 
