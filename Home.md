@@ -21,3 +21,24 @@ ABSOLUTE PATH: /home/michael/Asia
 
 RELATIVE PATH: Path in relation to present working directory (cd Asia)
 
+pushd: Remembers the CWD before changing to the directory specified in the cmd argument
+pushd and popd work together
+pushd: /home/var/log , popd: /home/var
+
+<img width="629" alt="image" src="https://github.com/user-attachments/assets/feb0b13e-c352-453e-8988-545e08e108b2">
+
+mv /home/m/e/morocco /home/m/a/m ===> mv sourcedir destinationdir  (Absolute Path)
+
+mv e/morocco a/ (RELATIVE PATH)
+
+**CORRECTING DIRECTORY NAME**
+
+mv asia/india/munbai asia/india/mumbai
+
+**COPY FILE FROM ONE DIRECTORY TO ANOTHER**
+
+cp asia/india/mumbai/city.txt africa/egypt/cairo
+
+**REMOVE A FILE FROM DIRECTORY**
+
+rm e/uk/lon/ton.txt
