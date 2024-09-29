@@ -51,6 +51,7 @@ For example, to add a variable using the command line:
 
 This command appends the export statement to the end of the ~/.profile file, making the variable MY_VARIABLE persistent across sessions.
 
+**ALIAS SETUP**
 To add an alias, like ll for ls -l, use:
 
 **echo 'alias ll="ls -l"' >> ~/.profile**
@@ -58,3 +59,9 @@ To add an alias, like ll for ls -l, use:
 **alias up=uptime**
 
 **echo 'alias up=uptime' >> ~bob/.profile**
+
+**CHANGE PROMPT**
+
+Run:PS1='[\d]\u@\h:\w$'
+
+echo 'PS1="[\d]\u@\h:\w$"' >> ~/.profile
